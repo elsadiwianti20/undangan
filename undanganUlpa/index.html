@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Wedding of Qhadry & Iphaa</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500&family=Amiri&display=swap" rel="stylesheet">
+<style>
+:root{--m:#6f0f44;--m2:#4a0a2e;--g:#e9cf94;--t:#f3e3c8;--card:rgba(0,0,0,.28)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;font-weight:300;color:var(--t);background:var(--m);max-width:480px;margin:auto;overflow-x:hidden;position:relative}
+body.lock{overflow:hidden;height:100vh}
+h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600;color:var(--g)}
+.sc{font-family:'Great Vibes',cursive;font-weight:400;color:#fff}
+p{font-size:13px;line-height:1.8}
+section{position:relative;padding:60px 22px 110px;text-align:center;background:
+ radial-gradient(circle at 50% 0,rgba(255,255,255,.06),transparent 60%),linear-gradient(var(--m),var(--m2) 140%)}
+.ph{background:linear-gradient(135deg,#8a1d5c,#3a0524);color:var(--g);font-size:11px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.line{display:flex;align-items:center;gap:10px;color:var(--g);font-size:12px;letter-spacing:1px;margin:14px 0}
+.line:before,.line:after{content:"";flex:1;border-top:1px solid var(--g)}
+.btn{display:inline-block;background:linear-gradient(#f7e3b0,#d9b873);color:#5a2a10;border:0;border-radius:20px;padding:7px 16px;font:500 11px Poppins;text-decoration:none;cursor:pointer}
+.box{background:linear-gradient(rgba(255,255,255,.05),rgba(0,0,0,.45));border:1px solid rgba(233,207,148,.5);border-radius:14px;padding:22px 16px;margin:14px 0}
+
+/* COVER */
+#cover{position:fixed;inset:0;max-width:480px;margin:auto;z-index:200;text-align:center;color:#fff;display:flex;flex-direction:column;
+ justify-content:flex-end;align-items:center;padding:0 24px 50px;transition:transform 1.1s}
+#cover.open{transform:translateY(-100%)}
+#cover .bg{position:absolute;inset:0;z-index:-1;background:#2a0418}
+#cover .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(0,0,0,.9))}
+#cover small{letter-spacing:2px;font-size:9px}
+#cover .n{font-size:46px;margin:6px 0 90px}
+#cover b{font-weight:500;color:#fff;font-size:20px;display:block;margin:4px 0 10px}
+
+/* HERO */
+#home{min-height:100vh;padding:0;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+#home .bg{position:absolute;inset:0;z-index:0}
+#home .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,var(--m) 88%)}
+#home .in{position:relative;z-index:1;padding:0 20px 110px}
+#home .n{font-size:50px;margin:2px 0 6px}
+.thumbs{display:flex;gap:6px;margin-top:22px}
+.thumbs .ph{flex:1;height:70px;border-radius:16px 16px 4px 4px;border:1px solid var(--g)}
+.orn{display:block;margin:0 auto 20px}
+
+/* ayat */
+.ayat{font-family:Amiri,serif;font-size:19px;line-height:2.1;color:var(--g);direction:rtl;margin:20px 0}
+.card-house{border-radius:14px;background:linear-gradient(rgba(0,0,0,.2),rgba(0,0,0,.4));border:1px solid rgba(233,207,148,.3);padding:24px 16px 0;overflow:hidden;position:relative}
+.sun{width:200px;height:200px;border-radius:50%;margin:-40px auto 0;background:radial-gradient(#f5d68a,#c6993d 55%,transparent 72%);opacity:.9;position:absolute;left:50%;bottom:-30px;transform:translateX(-50%)}
+.card-house svg{position:relative;display:block;margin:30px auto 0}
+
+/* pasangan */
+.oval{width:230px;height:260px;margin:24px auto 10px;border-radius:50%;position:relative;border:0;
+ box-shadow:0 0 0 10px rgba(233,207,148,.15),0 0 60px 10px rgba(233,160,60,.45)}
+.oval .ph{width:100%;height:100%;border-radius:50%}
+.person .sc{font-size:34px}
+.person h3{font-size:20px;margin:6px 0 4px;color:#f5deb0;font-weight:400}
+
+/* arch + countdown */
+.arch{border:1px solid var(--g);border-radius:140px 140px 14px 14px;padding:30px 20px 20px;margin-top:30px}
+.cd{display:flex;justify-content:space-around;margin-top:16px}
+.cd div{font:600 22px 'Cormorant Garamond'}.cd span{display:block;font:300 12px Poppins}
+.pin{width:30px;margin:10px auto}
+.ev .sc{font-size:38px;margin:10px 0}
+.ev p.k{font-size:11px;letter-spacing:1px;text-transform:uppercase}
+.tall{border-radius:140px 140px 10px 10px;border:1px solid var(--g);height:420px;margin-top:26px;overflow:hidden}
+.tall.ph{display:flex}
+
+/* stories */
+.stories .big{height:290px;border-radius:14px;margin:20px 0;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.stories .box h3{font-style:italic;font-size:18px;color:#fff}
+.mas{columns:2;column-gap:6px;margin-top:14px}
+.mas .ph{margin-bottom:6px;border-radius:6px;break-inside:avoid}
+
+/* gift */
+.rek{display:none;background:#e7d0d6;color:#7b2b49;border-radius:6px;padding:12px;margin-top:14px}
+.rek.show{display:block}.rek b{font-size:18px;letter-spacing:2px;display:block}
+
+/* rsvp */
+.rsvp h2{font-size:30px;font-weight:400;color:#fbe9cf}
+.cnt{display:flex;gap:10px;margin:12px 0}
+.cnt div{flex:1;padding:10px;border-radius:8px;color:#fff;font-size:11px}
+.cnt b{display:block;font-size:20px}
+input,textarea,select{width:100%;padding:10px;margin:5px 0;border-radius:6px;border:1px solid #ccc;background:#fff;color:#333;font:300 12px Poppins}
+.cm{max-height:220px;overflow:auto;text-align:left;margin-top:12px}
+.cm div{background:rgba(0,0,0,.3);border-radius:8px;padding:8px 12px;margin-bottom:6px;font-size:12px}
+.cm b{color:var(--g)}
+
+/* dekor bawah + nav */
+.band{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;height:46px;z-index:40;pointer-events:none;opacity:0;transition:.6s;
+ background:linear-gradient(#0000,#0006),repeating-linear-gradient(90deg,#0f6b4a 0 8px,#d9a63a 8px 16px,#c42f4a 16px 24px,#1c1c1c 24px 32px,#e9cf94 32px 36px);
+ border-top:3px solid var(--g);clip-path:polygon(0 12%,3% 0,6% 12%,9% 0,12% 12%,15% 0,18% 12%,21% 0,24% 12%,27% 0,30% 12%,33% 0,36% 12%,39% 0,42% 12%,45% 0,48% 12%,51% 0,54% 12%,57% 0,60% 12%,63% 0,66% 12%,69% 0,72% 12%,75% 0,78% 12%,81% 0,84% 12%,87% 0,90% 12%,93% 0,96% 12%,100% 0,100% 100%,0 100%)}
+nav{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);width:calc(100% - 28px);max-width:440px;z-index:50;display:flex;justify-content:space-around;align-items:center;
+ height:58px;border-radius:30px;background:linear-gradient(#4a0a2e,#2c0419);border:1px solid rgba(233,207,148,.4);box-shadow:0 10px 30px rgba(0,0,0,.5);opacity:0;transition:.6s}
+nav a{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:rgba(233,207,148,.7);text-decoration:none;transition:.35s}
+nav a svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+nav a span{display:none}
+nav a.on{transform:translateY(-16px);background:linear-gradient(135deg,#f7e3b0,#d9b873);color:#4a0a2e;box-shadow:0 8px 18px rgba(0,0,0,.45),0 0 0 5px #4a0a2e}
+#music{position:fixed;left:max(10px,calc(50% - 230px));bottom:70px;z-index:60;width:30px;height:30px;border-radius:50%;border:0;background:#fff;color:var(--m);opacity:0;transition:.6s;cursor:pointer}
+#music.spin{animation:sp 4s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.rv{opacity:0;transform:translateY(26px);transition:all .9s}.rv.show{opacity:1;transform:none}
+</style>
+</head>
+<body class="lock">
+
+<!-- COVER -->
+<div id="cover">
+  <div class="bg ph" style="position:absolute"><img src="img/cover.jpg" alt="" onerror="this.remove()"></div>
+  <small>YOU ARE INVITED TO THE WEDDING OF</small>
+  <h1 class="sc n">ipul &amp; ulpa</h1>
+  <small style="font-size:10px">Kepada Yth. Bapak/Ibu/Saudara/i</small>
+  <b id="guest">Ibu fadilah</b>
+  <small style="font-size:9px;margin-bottom:14px">Mohon maaf apabila ada kesalahan penulisan nama dan gelar</small>
+  <button class="btn" id="open">✉ OPEN INVITATION</button>
+</div>
+<audio id="bgm" loop src="musik.mp4"></audio>
+<button id="music">♪</button>
+
+<!-- HERO -->
+<section id="home">
+  <div class="bg ph"><img src="img/cover.jpg" alt="" onerror="this.remove()"></div>
+  <div class="in">
+    <small style="font-size:9px;letter-spacing:3px">THE WEDDING CEREMONY OF</small>
+    <h1 class="sc n">ipul &amp; ulpa</h1>
+    <p style="letter-spacing:2px;font-size:11px" id="dHero"></p>
+    <div class="thumbs"><div class="ph"><img src="img/1.jpg" alt="" onerror="this.remove()"></div><div class="ph"><img src="img/2.jpg" alt="" onerror="this.remove()"></div><div class="ph"><img src="img/3.jpg" alt="" onerror="this.remove()"></div><div class="ph"><img src="img/4.jpg" alt="" onerror="this.remove()"></div></div>
+  </div>
+</section>
+
+<!-- AYAT -->
+<section id="ayat">
+  <svg class="orn rv" width="170" height="60" viewBox="0 0 170 60"><g fill="none" stroke-width="3"><path d="M85 30C70 6 25 4 8 24c14 22 58 26 77 6z" fill="#0f6b4a" stroke="#c42f4a"/><path d="M85 30C100 6 145 4 162 24c-14 22-58 26-77 6z" fill="#0f6b4a" stroke="#c42f4a"/></g><circle cx="42" cy="26" r="9" fill="#e9b73a"/><circle cx="128" cy="26" r="9" fill="#e9b73a"/><circle cx="85" cy="30" r="4" fill="#e9cf94"/></svg>
+  <p class="ayat rv">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ</p>
+  <p class="rv" style="color:var(--g)">"Di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang."</p>
+  <div class="line rv" style="margin-top:34px">QS. Ar-Rum Ayat 21</div>
+</section>
+
+<!-- BISMILLAH + MEMPELAI -->
+<section id="couple">
+  <div class="box rv">
+    <div style="font-family:Amiri;font-size:26px;color:var(--g)">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+    <p style="margin-top:12px">Dengan memohon rahmat dan ridho Allah Subhanahu Wa Ta'ala, insya'Allah kami akan menyelenggarakan acara pernikahan</p>
+    <div class="card-house" style="margin-top:16px;height:190px"><div class="sun"></div>
+      <svg width="240" height="120" viewBox="0 0 240 120"><g fill="#1b1209"><path d="M20 55 120 8l100 47z"/><rect x="45" y="55" width="150" height="22"/><path d="M60 77h120v8H60z"/><g><rect x="60" y="85" width="5" height="32"/><rect x="85" y="85" width="5" height="32"/><rect x="110" y="85" width="5" height="32"/><rect x="135" y="85" width="5" height="32"/><rect x="160" y="85" width="5" height="32"/><rect x="180" y="85" width="5" height="32"/></g></g></svg>
+    </div>
+  </div>
+
+  <div class="person rv" style="margin-top:34px">
+    <h3 style="font-size:16px;font-weight:400;color:#fff">Putra Bungsu dari</h3>
+    <div class="oval"><div class="ph"><img src="img/pria.jpg" alt="" onerror="this.remove()"></div></div>
+    <div class="sc">saipul</div>
+    <h3>ipul Al saipul</h3>
+    <p>Putra Bungsu dari<br>Bapak Abd. Rahman Sikki &amp; Alm Ibu Hamsiah</p>
+    <a class="btn" style="margin-top:8px" href="https://instagram.com/" target="_blank">◎ @ipul</a>
+  </div>
+  <div class="line sc rv" style="font-size:30px;margin:34px 0">dengan</div>
+  <div class="person rv">
+    <div class="oval"><div class="ph"><img src="img/wanita.jpg" alt="" onerror="this.remove()"></div></div>
+    <div class="sc">ulpa</div>
+    <h3>Siti nurhayati</h3>
+    <p>Putri Keempat dari<br>Bapak Mursalim &amp; Ibu Samsia</p>
+    <a class="btn" style="margin-top:8px" href="https://instagram.com/" target="_blank">◎ @ulpa</a>
+  </div>
+</section>
+
+<!-- ACARA -->
+<section id="event" class="ev">
+  <div class="arch rv">
+    <svg width="90" height="70" viewBox="0 0 90 70"><path d="M45 4l8 20 14-14 4 26H19l4-26 14 14z" fill="#e9b73a"/><ellipse cx="45" cy="50" rx="36" ry="12" fill="#1b1209" stroke="#e9cf94"/></svg>
+    <div class="cd"><div id="d">0<span>hari</span></div><div id="h">0<span>jam</span></div><div id="m">0<span>menit</span></div><div id="s">0<span>detik</span></div></div>
+  </div>
+
+  <div class="box rv" style="margin-top:30px">
+    <div class="sc">Akad Nikah</div>
+    <div class="line" id="akadTgl">RABU, 23 Desember 2026</div>
+    <p>Pukul 10:00 WITA - Selesai</p>
+    <svg class="pin" viewBox="0 0 24 24" fill="#e9cf94"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.500a2.5 2.5 0 0 1 0 5z"/></svg>
+    <p class="k" style="margin:6px 0">KEDIAMAN MEMPELAI WANITA</p>
+    <p style="font-size:11px">rondongan</p><br>
+    <a class="btn" target="_blank" href="https://maps.google.com/?q=Palopo">📍 Google Maps</a>
+  </div>
+</section>
+
+<!-- STORIES -->
+<section id="story" class="stories">
+  <p class="sc" style="font-size:22px">LIVE</p><p class="sc" style="font-size:30px;margin-top:-8px">Moment</p>
+  <p class="rv">Bantu mengabadikan momen-momen bahagia di hari pernikahan kami dengan menandai postingan anda dengan hashtag berikut :</p>
+  <a class="btn" style="margin:10px 0 40px" href="#">#IpulUlpa</a>
+  <p class="sc" style="font-size:22px">OUR</p><p class="sc" style="font-size:38px;margin-top:-8px">Stories</p>
+  <div class="big ph rv"><img src="img/6.jpg" alt="" onerror="this.remove()"></div>
+  <div class="box rv"><h3>Awal Pertemuan</h3><p>Awal pertemuan kami di tahun 2018, kebetulan saat itu seperguruan pencak silat.</p></div>
+  <div class="box rv"><h3>Relationship</h3><p>Akhir tahun 2018 kami resmi menjalin hubungan dengan status berpacaran.</p></div>
+  <div class="box rv"><h3>Lamaran</h3><p>8 tahun penantian, akhirnya kami resmi lamaran di tahun 2026.</p></div>
+</section>
+
+<!-- GALERI -->
+<section id="gallery">
+  <p class="sc" style="font-size:22px">OUR</p><p class="sc" style="font-size:38px;margin-top:-8px">Gallery</p>
+  <div class="mas" id="mas"></div>
+</section>
+
+<!-- GIFT + RSVP -->
+<section id="gift">
+  <h2 style="font-size:26px" class="rv">Wedding Gift</h2>
+  <p class="rv" style="margin:10px 0">Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Dan jika memberi adalah ungkapan tanda kasih Anda, Anda dapat memberi kado secara cashless.</p>
+  <button class="btn" id="showRek">🔍 Lihat Rekening</button>
+  <div class="rek" id="rek"><p>QHADRY / IPHAA</p><b id="norek">1234567890</b><p>Bank BRI</p><br><button class="btn" id="copy">⧉ Salin Nomor</button></div>
+  <p style="font-style:italic;font-size:11px;margin:20px 0">Mohon konfirmasi jika sudah kirim kado/TF</p>
+  <div class="line">Hubungi Kami</div>
+  <a class="btn" style="background:#b7e2c0" target="_blank" href="https://wa.me/6281234567890">WhatsApp Konfirmasi</a>
+</section>
+
+<section id="rsvp" class="rsvp">
+  <h2 class="rv">Konfirmasi Kehadiran &amp; Do'a</h2>
+  <p class="rv" style="margin:14px 0">Kirimkan Ucapan Dan Doa Restu Untuk Kami</p>
+  <div class="box rv" style="padding:14px">
+    <p id="total">0 Comments</p>
+    <div class="cnt"><div style="background:#b9efc0;color:#165"><b id="nh">0</b>Hadir</div><div style="background:#f98ba0"><b id="nt">0</b>Tidak Hadir</div></div>
+    <input id="nama" placeholder="Nama"><textarea id="uc" rows="3" placeholder="Ucapan"></textarea>
+    <select id="st"><option value="">Konfirmasi Kehadiran</option><option>Hadir</option><option>Tidak Hadir</option></select>
+    <div style="text-align:left"><button class="btn" id="kirim" style="border-radius:3px">Kirim</button></div>
+    <div class="cm" id="cm"></div>
+  </div>
+  <div class="rv" style="margin-top:40px"><small style="font-size:9px;letter-spacing:3px">JOIN OUR WEDDING</small>
+    <div class="sc" style="font-size:44px">Ipul &amp; Ulpa</div>
+    <p style="font-size:11px">Terima kasih atas doa restu dan kehadiran Anda.</p></div>
+</section>
+
+<div class="band"></div>
+<nav id="nav"><a href="#home" title="Home">⌂</a><a href="#couple" title="Mempelai">☺</a><a href="#event" title="Acara">▦</a><a href="#gallery" title="Galeri">▣</a><a href="#gift" title="Hadiah">🎁</a><a href="#rsvp" title="Ucapan">💬</a></nav>
+
+<script>
+/* ===== PENGATURAN ===== */
+const CFG={ akad:"2026-12-23T10:00:00+08:00", teksHero:"RABU, 23 DESEMBER 2026", jumlahFoto:6 };
+const $=id=>document.getElementById(id);
+document.getElementById("dHero").textContent=CFG.teksHero;
+
+const to=new URLSearchParams(location.search).get("to"); if(to)$("guest").textContent=to;
+
+$("open").onclick=()=>{$("cover").classList.add("open");document.body.classList.remove("lock");document.body.classList.add("ready");
+  $("bgm").play().then(()=>$("music").classList.add("spin")).catch(()=>{});scrollTo(0,0)};
+$("music").onclick=()=>{const a=$("bgm");if(a.paused){a.play();$("music").classList.add("spin")}else{a.pause();$("music").classList.remove("spin")}};
+
+function tick(){const f=Math.max(0,new Date(CFG.akad)-new Date());
+ const v=[f/864e5,f/36e5%24,f/6e4%60,f/1e3%60].map(Math.floor),l=["hari","jam","menit","detik"];
+ ["d","h","m","s"].forEach((k,i)=>$(k).innerHTML=v[i]+"<span>"+l[i]+"</span>")}
+tick();setInterval(tick,1000);
+
+/* galeri: foto img/g1.jpg ... gN.jpg */
+const hs=[190,150,170,210,160,200,150,180,170,190];
+for(let i=0;i<CFG.jumlahFoto;i++)$("mas").insertAdjacentHTML("beforeend",
+ `<div class="ph rv" style="height:${hs[i%10]}px"><img src="img/g${i+1}.jpg" alt="" onerror="this.remove()">${i+1}</div>`);
+
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add("show")),{threshold:.1});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+const links=[...document.querySelectorAll("nav a")];
+const so=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){const id=x.target.id;
+ links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+id))}}),{threshold:.4});
+document.querySelectorAll("section").forEach(s=>so.observe(s));
+
+$("showRek").onclick=()=>$("rek").classList.toggle("show");
+$("copy").onclick=e=>{navigator.clipboard.writeText($("norek").textContent);e.target.textContent="Tersalin ✓"};
+
+/* ucapan (disimpan di browser; untuk online perlu backend) */
+let data=JSON.parse(localStorage.getItem("ucapan")||"[]");
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function draw(){$("cm").innerHTML=data.map(c=>`<div><b>${c.n}</b> · ${c.s||""}<br>${c.u}</div>`).join("");
+ $("total").textContent=data.length+" Comments";
+ $("nh").textContent=data.filter(c=>c.s==="Hadir").length;$("nt").textContent=data.filter(c=>c.s==="Tidak Hadir").length}
+$("kirim").onclick=()=>{const n=esc($("nama").value.trim()),u=esc($("uc").value.trim());
+ if(!n||!u)return alert("Nama dan ucapan wajib diisi");
+ data.unshift({n,u,s:$("st").value});localStorage.setItem("ucapan",JSON.stringify(data));
+ $("nama").value=$("uc").value="";draw()};
+draw();
+</script>
+</body>
+</html>
